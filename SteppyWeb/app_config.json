@@ -1,0 +1,19 @@
+{
+  "model_dirs": {
+    "llm_models_dir": "../acestep.cpp/models",
+    "text_encoder_models_dir": "../acestep.cpp/models",
+    "diffusion_models_dir": "../acestep.cpp/models",
+    "autoencoder_models_dir": "../acestep.cpp/models"
+  },
+  "artifacts_dir": "../artifacts",
+  "saved_audio_dir": "../artifacts/generated",
+  "llm_completion_bin": "../acestep.cpp/build/ace-qwen3",
+  "dit_vae_bin": "../acestep.cpp/build/dit-vae",
+  "port": 14987,
+  "allowed_ip_ranges": [
+    "127.0.0.1/32",
+    "10.0.0.0/8",
+    "172.16.0.0/12",
+    "192.168.0.0/16"
+  ]
+}

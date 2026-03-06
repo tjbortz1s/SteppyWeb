@@ -1,0 +1,56 @@
+/acestep.cpp/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python build artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+
+# Frontend dependencies and build output
+SteppyWebFrontend/node_modules/
+SteppyWebFrontend/dist/
+
+# Node / React tooling caches and logs
+**/node_modules/
+**/.npm/
+**/.pnpm-store/
+**/.yarn/
+**/.parcel-cache/
+**/.cache/
+**/coverage/
+**/*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Copied frontend bundles and local artifacts
+SteppyWeb/index.js
+SteppyWeb/index.css
+artifacts/
+
+# Local editor settings
+.vscode/
